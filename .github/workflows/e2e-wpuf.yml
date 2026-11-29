@@ -64,7 +64,7 @@ jobs:
     timeout-minutes: 120
     runs-on: ubuntu-22.04
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         include:
           # 105 tests — the single biggest spec, runs alone.
